@@ -10,7 +10,7 @@ import os
 
 LINE = (
     "Please select all the bicycles. The robot passed in 0.4 seconds; "
-    "you are on minute three, and I am starting to enjoy this."
+    "you are on minute three, and I am starting to relish this."
 )
 
 
